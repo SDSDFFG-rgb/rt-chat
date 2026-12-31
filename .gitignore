@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.env.*
+*.local.json
+config.json
+config.*.json
+*.log
+*.ndjson
+*.jsonl
+.local/
+private/
